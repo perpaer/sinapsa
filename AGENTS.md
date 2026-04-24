@@ -20,7 +20,7 @@ A **markdown-based (Obsidian-compatible) agentic PKM vault** — not a software 
 
 - **Frontmatter** required on all notes except inbox captures (`SPEC.md §4.1` for exact schema).
 - **Filenames:** atomic notes are `kebab-case-idea.md` (no date prefix); daily notes are `YYYY-MM-DD.md`; inbox files are `YYYYMMDD-slug.md`.
-- **Links:** Obsidian wiki-links `[[note-file-name]]` (no `.md` extension) placed in `## Links` section.
+- **Links:** Obsidian wiki-links `[[note-file-name]]` (no `.md` extension) placed where they fit naturally in the note.
 - **Tags:** Lowercase kebab-case in frontmatter array. Reuse existing tags — scan `notes/` first.
 - **Voice:** Neutral or second-person. Dense, no filler. **Never first-person** (no "I think...").
 
@@ -58,7 +58,7 @@ Key steps:
 4. Report what was created or updated.
 
 When creating notes during processing:
-- Scan existing `notes/` for related notes; add `[[wiki-links]]` in the Links section.
+- Scan existing `notes/` for related notes; add `[[wiki-links]]` where they fit naturally in the note.
 - Check existing tags before inventing new ones.
 
 ### `/research [topic or question]`

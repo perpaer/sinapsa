@@ -134,8 +134,10 @@ A single inbox file can produce output in multiple categories (e.g., a note that
 **Atomic note (`notes/`):**
 - Filename: `kebab-slug.md` — named after the idea, no date prefix
 - YAML frontmatter: `title`, `tags`, `created`
-- Sections: Main idea, Links, References
-- Links to related notes via `[[wiki-links]]` in the Links section
+ - Sections: Main idea, (optional body sections), References
+ - Links to related notes via `[[wiki-links]]` wherever they fit naturally in the note
+
+Body sections are flexible — add H2/H3 headings between `Main idea` and `References` as needed (e.g. `## Components`, `## Why it matters`, `## Limitations`). Keep the standard skeleton lightweight; expand only when the idea warrants it.
 
 **Task (`TODO.md`):**
 - Task list item: `- [ ] <task description>`
@@ -143,7 +145,6 @@ A single inbox file can produce output in multiple categories (e.g., a note that
 
 **Journal entry (`journal/YYYY-MM-DD.md`):**
 - Appended under an appropriate heading
-- Created from `templates/daily.md` if it doesn't exist
 
 ### Archival
 

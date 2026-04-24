@@ -24,8 +24,8 @@ A single inbox file can produce output in multiple categories (e.g. a note that 
 **Atomic note** (`notes/`):
 - File name: `kebab-slug.md` — named after the idea, no date prefix
 - YAML frontmatter: `title`, `tags`, `created`
-- Sections: Main idea, Links, References
-- Scan existing `notes/` to find related notes; add `[[wiki-links]]` in the Links section
+- Sections: Main idea, optional body sections, References
+- Scan existing `notes/` to find related notes; add `[[wiki-links]]` where they fit naturally in the note
 - Check existing tags before inventing new ones
 
 **Task** (`TODO.md`):
